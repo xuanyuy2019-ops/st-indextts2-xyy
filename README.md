@@ -1,4 +1,5 @@
-
+# xyy 魔改（2026-05-15）
+原版: https://github.com/bronie-honkai/st-indextts2
 
 # v1.4.0 更新（2026-04-16）
 
